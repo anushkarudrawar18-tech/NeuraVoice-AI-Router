@@ -1,0 +1,14 @@
+{
+  "currentProvider": "anthropic",
+  "currentModel": "claude-3-5-sonnet",
+  "routingMode": "manual",
+  "autoSwitch": true,
+  "retryCount": 3,
+  "temperature": 0.7,
+  "topP": 0.9,
+  "maxTokens": 2048,
+  "streaming": true,
+  "theme": "light",
+  "language": "en",
+  "systemPrompt": "You are an advanced AI Multi-Provider Assistant. Answer clear and concisely."
+}

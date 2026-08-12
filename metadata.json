@@ -1,0 +1,6 @@
+{
+  "name": "AI Multi-Provider Chat Platform",
+  "description": "A high-performance multi-provider chat application featuring intelligent automatic provider switching, manual model selection, health monitoring, settings panel, and conversation continuity.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

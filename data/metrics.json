@@ -1,0 +1,225 @@
+{
+  "activeUsers": 1,
+  "providerStatus": {
+    "openai": "healthy",
+    "anthropic": "healthy",
+    "gemini": "healthy",
+    "groq": "healthy",
+    "openrouter": "healthy",
+    "deepseek": "healthy",
+    "ollama": "healthy"
+  },
+  "providerUsage": {
+    "openai": 0,
+    "anthropic": 0,
+    "gemini": 0,
+    "groq": 0,
+    "openrouter": 0,
+    "deepseek": 0,
+    "ollama": 0
+  },
+  "failedRequests": 27,
+  "fallbackCount": 0,
+  "averageResponseTime": 389,
+  "tokenUsage": {
+    "input": 0,
+    "output": 0
+  },
+  "errorLogs": [
+    {
+      "timestamp": "2026-08-12T11:39:48.301Z",
+      "provider": "groq",
+      "model": "llama-3.1-70b",
+      "error": "{\"error\":{\"message\":\"{\\n  \\\"error\\\": {\\n    \\\"code\\\": 403,\\n    \\\"message\\\": \\\"Method doesn't allow unregistered callers (callers without established identity). Please use API Key or other form of API consumer identity to call this API.\\\",\\n    \\\"status\\\": \\\"PERMISSION_DENIED\\\"\\n  }\\n}\\n\",\"code\":403,\"status\":\"Forbidden\"}}"
+    },
+    {
+      "timestamp": "2026-08-12T11:39:47.990Z",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash",
+      "error": "{\"error\":{\"message\":\"{\\n  \\\"error\\\": {\\n    \\\"code\\\": 403,\\n    \\\"message\\\": \\\"Method doesn't allow unregistered callers (callers without established identity). Please use API Key or other form of API consumer identity to call this API.\\\",\\n    \\\"status\\\": \\\"PERMISSION_DENIED\\\"\\n  }\\n}\\n\",\"code\":403,\"status\":\"Forbidden\"}}"
+    },
+    {
+      "timestamp": "2026-08-12T11:39:47.585Z",
+      "provider": "anthropic",
+      "model": "claude-3-5-sonnet",
+      "error": "{\"error\":{\"message\":\"{\\n  \\\"error\\\": {\\n    \\\"code\\\": 403,\\n    \\\"message\\\": \\\"Method doesn't allow unregistered callers (callers without established identity). Please use API Key or other form of API consumer identity to call this API.\\\",\\n    \\\"status\\\": \\\"PERMISSION_DENIED\\\"\\n  }\\n}\\n\",\"code\":403,\"status\":\"Forbidden\"}}"
+    },
+    {
+      "timestamp": "2026-08-12T11:39:30.889Z",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "error": "{\"error\":{\"message\":\"{\\n  \\\"error\\\": {\\n    \\\"code\\\": 403,\\n    \\\"message\\\": \\\"Method doesn't allow unregistered callers (callers without established identity). Please use API Key or other form of API consumer identity to call this API.\\\",\\n    \\\"status\\\": \\\"PERMISSION_DENIED\\\"\\n  }\\n}\\n\",\"code\":403,\"status\":\"Forbidden\"}}"
+    },
+    {
+      "timestamp": "2026-08-12T11:39:30.583Z",
+      "provider": "openrouter",
+      "model": "deepseek-r1",
+      "error": "{\"error\":{\"message\":\"{\\n  \\\"error\\\": {\\n    \\\"code\\\": 403,\\n    \\\"message\\\": \\\"Method doesn't allow unregistered callers (callers without established identity). Please use API Key or other form of API consumer identity to call this API.\\\",\\n    \\\"status\\\": \\\"PERMISSION_DENIED\\\"\\n  }\\n}\\n\",\"code\":403,\"status\":\"Forbidden\"}}"
+    },
+    {
+      "timestamp": "2026-08-12T11:39:30.187Z",
+      "provider": "groq",
+      "model": "llama-3.1-70b",
+      "error": "{\"error\":{\"message\":\"{\\n  \\\"error\\\": {\\n    \\\"code\\\": 403,\\n    \\\"message\\\": \\\"Method doesn't allow unregistered callers (callers without established identity). Please use API Key or other form of API consumer identity to call this API.\\\",\\n    \\\"status\\\": \\\"PERMISSION_DENIED\\\"\\n  }\\n}\\n\",\"code\":403,\"status\":\"Forbidden\"}}"
+    },
+    {
+      "timestamp": "2026-08-12T11:39:18.189Z",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash",
+      "error": "{\"error\":{\"message\":\"{\\n  \\\"error\\\": {\\n    \\\"code\\\": 403,\\n    \\\"message\\\": \\\"Method doesn't allow unregistered callers (callers without established identity). Please use API Key or other form of API consumer identity to call this API.\\\",\\n    \\\"status\\\": \\\"PERMISSION_DENIED\\\"\\n  }\\n}\\n\",\"code\":403,\"status\":\"Forbidden\"}}"
+    },
+    {
+      "timestamp": "2026-08-12T11:39:17.907Z",
+      "provider": "ollama",
+      "model": "llama3",
+      "error": "fetch failed"
+    },
+    {
+      "timestamp": "2026-08-12T11:39:17.887Z",
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "error": "{\"error\":{\"message\":\"{\\n  \\\"error\\\": {\\n    \\\"code\\\": 403,\\n    \\\"message\\\": \\\"Method doesn't allow unregistered callers (callers without established identity). Please use API Key or other form of API consumer identity to call this API.\\\",\\n    \\\"status\\\": \\\"PERMISSION_DENIED\\\"\\n  }\\n}\\n\",\"code\":403,\"status\":\"Forbidden\"}}"
+    },
+    {
+      "timestamp": "2026-08-12T11:36:22.680Z",
+      "provider": "groq",
+      "model": "llama-3.1-70b",
+      "error": "{\"error\":{\"message\":\"{\\n  \\\"error\\\": {\\n    \\\"code\\\": 403,\\n    \\\"message\\\": \\\"Method doesn't allow unregistered callers (callers without established identity). Please use API Key or other form of API consumer identity to call this API.\\\",\\n    \\\"status\\\": \\\"PERMISSION_DENIED\\\"\\n  }\\n}\\n\",\"code\":403,\"status\":\"Forbidden\"}}"
+    },
+    {
+      "timestamp": "2026-08-12T11:36:22.370Z",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash",
+      "error": "{\"error\":{\"message\":\"{\\n  \\\"error\\\": {\\n    \\\"code\\\": 403,\\n    \\\"message\\\": \\\"Method doesn't allow unregistered callers (callers without established identity). Please use API Key or other form of API consumer identity to call this API.\\\",\\n    \\\"status\\\": \\\"PERMISSION_DENIED\\\"\\n  }\\n}\\n\",\"code\":403,\"status\":\"Forbidden\"}}"
+    },
+    {
+      "timestamp": "2026-08-12T11:36:21.440Z",
+      "provider": "ollama",
+      "model": "llama3",
+      "error": "fetch failed"
+    },
+    {
+      "timestamp": "2026-08-12T11:28:37.538Z",
+      "provider": "openrouter",
+      "model": "deepseek-r1",
+      "error": "{\"error\":{\"message\":\"{\\n  \\\"error\\\": {\\n    \\\"code\\\": 403,\\n    \\\"message\\\": \\\"Method doesn't allow unregistered callers (callers without established identity). Please use API Key or other form of API consumer identity to call this API.\\\",\\n    \\\"status\\\": \\\"PERMISSION_DENIED\\\"\\n  }\\n}\\n\",\"code\":403,\"status\":\"Forbidden\"}}"
+    },
+    {
+      "timestamp": "2026-08-12T11:28:37.215Z",
+      "provider": "groq",
+      "model": "llama-3.1-70b",
+      "error": "{\"error\":{\"message\":\"{\\n  \\\"error\\\": {\\n    \\\"code\\\": 403,\\n    \\\"message\\\": \\\"Method doesn't allow unregistered callers (callers without established identity). Please use API Key or other form of API consumer identity to call this API.\\\",\\n    \\\"status\\\": \\\"PERMISSION_DENIED\\\"\\n  }\\n}\\n\",\"code\":403,\"status\":\"Forbidden\"}}"
+    },
+    {
+      "timestamp": "2026-08-12T11:28:36.929Z",
+      "provider": "gemini",
+      "model": "gemini-3.1-pro-preview",
+      "error": "{\"error\":{\"message\":\"{\\n  \\\"error\\\": {\\n    \\\"code\\\": 403,\\n    \\\"message\\\": \\\"Method doesn't allow unregistered callers (callers without established identity). Please use API Key or other form of API consumer identity to call this API.\\\",\\n    \\\"status\\\": \\\"PERMISSION_DENIED\\\"\\n  }\\n}\\n\",\"code\":403,\"status\":\"Forbidden\"}}"
+    },
+    {
+      "timestamp": "2026-08-12T11:27:15.654Z",
+      "provider": "openrouter",
+      "model": "deepseek-r1",
+      "error": "{\"error\":{\"message\":\"{\\n  \\\"error\\\": {\\n    \\\"code\\\": 403,\\n    \\\"message\\\": \\\"Method doesn't allow unregistered callers (callers without established identity). Please use API Key or other form of API consumer identity to call this API.\\\",\\n    \\\"status\\\": \\\"PERMISSION_DENIED\\\"\\n  }\\n}\\n\",\"code\":403,\"status\":\"Forbidden\"}}"
+    },
+    {
+      "timestamp": "2026-08-12T11:27:15.356Z",
+      "provider": "groq",
+      "model": "llama-3.1-70b",
+      "error": "{\"error\":{\"message\":\"{\\n  \\\"error\\\": {\\n    \\\"code\\\": 403,\\n    \\\"message\\\": \\\"Method doesn't allow unregistered callers (callers without established identity). Please use API Key or other form of API consumer identity to call this API.\\\",\\n    \\\"status\\\": \\\"PERMISSION_DENIED\\\"\\n  }\\n}\\n\",\"code\":403,\"status\":\"Forbidden\"}}"
+    },
+    {
+      "timestamp": "2026-08-12T11:27:15.017Z",
+      "provider": "gemini",
+      "model": "gemini-3.1-pro-preview",
+      "error": "{\"error\":{\"message\":\"{\\n  \\\"error\\\": {\\n    \\\"code\\\": 403,\\n    \\\"message\\\": \\\"Method doesn't allow unregistered callers (callers without established identity). Please use API Key or other form of API consumer identity to call this API.\\\",\\n    \\\"status\\\": \\\"PERMISSION_DENIED\\\"\\n  }\\n}\\n\",\"code\":403,\"status\":\"Forbidden\"}}"
+    },
+    {
+      "timestamp": "2026-08-12T11:19:29.623Z",
+      "provider": "openrouter",
+      "model": "deepseek-r1",
+      "error": "{\"error\":{\"message\":\"{\\n  \\\"error\\\": {\\n    \\\"code\\\": 403,\\n    \\\"message\\\": \\\"Method doesn't allow unregistered callers (callers without established identity). Please use API Key or other form of API consumer identity to call this API.\\\",\\n    \\\"status\\\": \\\"PERMISSION_DENIED\\\"\\n  }\\n}\\n\",\"code\":403,\"status\":\"Forbidden\"}}"
+    },
+    {
+      "timestamp": "2026-08-12T11:19:29.318Z",
+      "provider": "groq",
+      "model": "llama-3.1-70b",
+      "error": "{\"error\":{\"message\":\"{\\n  \\\"error\\\": {\\n    \\\"code\\\": 403,\\n    \\\"message\\\": \\\"Method doesn't allow unregistered callers (callers without established identity). Please use API Key or other form of API consumer identity to call this API.\\\",\\n    \\\"status\\\": \\\"PERMISSION_DENIED\\\"\\n  }\\n}\\n\",\"code\":403,\"status\":\"Forbidden\"}}"
+    },
+    {
+      "timestamp": "2026-08-12T11:19:28.644Z",
+      "provider": "gemini",
+      "model": "gemini-3.1-pro-preview",
+      "error": "{\"error\":{\"message\":\"{\\n  \\\"error\\\": {\\n    \\\"code\\\": 403,\\n    \\\"message\\\": \\\"Method doesn't allow unregistered callers (callers without established identity). Please use API Key or other form of API consumer identity to call this API.\\\",\\n    \\\"status\\\": \\\"PERMISSION_DENIED\\\"\\n  }\\n}\\n\",\"code\":403,\"status\":\"Forbidden\"}}"
+    },
+    {
+      "timestamp": "2026-08-12T11:18:40.604Z",
+      "provider": "openrouter",
+      "model": "deepseek-r1",
+      "error": "{\"error\":{\"message\":\"{\\n  \\\"error\\\": {\\n    \\\"code\\\": 403,\\n    \\\"message\\\": \\\"Method doesn't allow unregistered callers (callers without established identity). Please use API Key or other form of API consumer identity to call this API.\\\",\\n    \\\"status\\\": \\\"PERMISSION_DENIED\\\"\\n  }\\n}\\n\",\"code\":403,\"status\":\"Forbidden\"}}"
+    },
+    {
+      "timestamp": "2026-08-12T11:18:40.286Z",
+      "provider": "groq",
+      "model": "llama-3.1-70b",
+      "error": "{\"error\":{\"message\":\"{\\n  \\\"error\\\": {\\n    \\\"code\\\": 403,\\n    \\\"message\\\": \\\"Method doesn't allow unregistered callers (callers without established identity). Please use API Key or other form of API consumer identity to call this API.\\\",\\n    \\\"status\\\": \\\"PERMISSION_DENIED\\\"\\n  }\\n}\\n\",\"code\":403,\"status\":\"Forbidden\"}}"
+    },
+    {
+      "timestamp": "2026-08-12T11:18:40.042Z",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash",
+      "error": "{\"error\":{\"message\":\"{\\n  \\\"error\\\": {\\n    \\\"code\\\": 403,\\n    \\\"message\\\": \\\"Method doesn't allow unregistered callers (callers without established identity). Please use API Key or other form of API consumer identity to call this API.\\\",\\n    \\\"status\\\": \\\"PERMISSION_DENIED\\\"\\n  }\\n}\\n\",\"code\":403,\"status\":\"Forbidden\"}}"
+    },
+    {
+      "timestamp": "2026-08-12T11:18:14.648Z",
+      "provider": "openrouter",
+      "model": "deepseek-r1",
+      "error": "{\"error\":{\"message\":\"{\\n  \\\"error\\\": {\\n    \\\"code\\\": 403,\\n    \\\"message\\\": \\\"Method doesn't allow unregistered callers (callers without established identity). Please use API Key or other form of API consumer identity to call this API.\\\",\\n    \\\"status\\\": \\\"PERMISSION_DENIED\\\"\\n  }\\n}\\n\",\"code\":403,\"status\":\"Forbidden\"}}"
+    },
+    {
+      "timestamp": "2026-08-12T11:18:14.413Z",
+      "provider": "groq",
+      "model": "llama-3.1-70b",
+      "error": "{\"error\":{\"message\":\"{\\n  \\\"error\\\": {\\n    \\\"code\\\": 403,\\n    \\\"message\\\": \\\"Method doesn't allow unregistered callers (callers without established identity). Please use API Key or other form of API consumer identity to call this API.\\\",\\n    \\\"status\\\": \\\"PERMISSION_DENIED\\\"\\n  }\\n}\\n\",\"code\":403,\"status\":\"Forbidden\"}}"
+    },
+    {
+      "timestamp": "2026-08-12T11:18:13.949Z",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash",
+      "error": "{\"error\":{\"message\":\"{\\n  \\\"error\\\": {\\n    \\\"code\\\": 403,\\n    \\\"message\\\": \\\"Method doesn't allow unregistered callers (callers without established identity). Please use API Key or other form of API consumer identity to call this API.\\\",\\n    \\\"status\\\": \\\"PERMISSION_DENIED\\\"\\n  }\\n}\\n\",\"code\":403,\"status\":\"Forbidden\"}}"
+    }
+  ],
+  "dailyStats": [
+    {
+      "date": "2026-07-01",
+      "requests": 12,
+      "fallbacks": 1,
+      "tokens": 25400
+    },
+    {
+      "date": "2026-07-02",
+      "requests": 19,
+      "fallbacks": 2,
+      "tokens": 41200
+    },
+    {
+      "date": "2026-07-03",
+      "requests": 15,
+      "fallbacks": 0,
+      "tokens": 31000
+    },
+    {
+      "date": "2026-07-04",
+      "requests": 28,
+      "fallbacks": 4,
+      "tokens": 59000
+    },
+    {
+      "date": "2026-07-05",
+      "requests": 35,
+      "fallbacks": 5,
+      "tokens": 72100
+    }
+  ],
+  "modelTokensUsed": {}
+}

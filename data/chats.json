@@ -1,0 +1,67 @@
+[
+  {
+    "id": "chat-ewkr9qd",
+    "title": "hi",
+    "messages": [
+      {
+        "id": "msg-itie0l8",
+        "role": "user",
+        "content": "hi",
+        "timestamp": "2026-08-12T11:18:12.827Z"
+      },
+      {
+        "id": "msg-9hj1vgw",
+        "role": "user",
+        "content": "who is the pm of india",
+        "timestamp": "2026-08-12T11:18:39.468Z"
+      },
+      {
+        "id": "msg-f7an0e8",
+        "role": "user",
+        "content": "why this model is not working",
+        "timestamp": "2026-08-12T11:19:28.320Z"
+      },
+      {
+        "id": "msg-whjtw91",
+        "role": "user",
+        "content": "hello",
+        "timestamp": "2026-08-12T11:27:14.736Z"
+      },
+      {
+        "id": "msg-k77hoq1",
+        "role": "user",
+        "content": "hello",
+        "timestamp": "2026-08-12T11:28:36.609Z"
+      },
+      {
+        "id": "msg-1nh2b06",
+        "role": "user",
+        "content": "hi",
+        "timestamp": "2026-08-12T11:36:21.352Z"
+      },
+      {
+        "id": "msg-zpbq5ep",
+        "role": "user",
+        "content": "hi",
+        "timestamp": "2026-08-12T11:39:17.306Z"
+      },
+      {
+        "id": "msg-h6xkdq8",
+        "role": "user",
+        "content": "hi",
+        "timestamp": "2026-08-12T11:39:29.430Z"
+      },
+      {
+        "id": "msg-4h5c4ri",
+        "role": "user",
+        "content": "hi",
+        "timestamp": "2026-08-12T11:39:46.845Z"
+      }
+    ],
+    "isPinned": false,
+    "isArchived": false,
+    "createdAt": "2026-08-12T11:18:13.141Z",
+    "updatedAt": "2026-08-12T11:39:46.847Z",
+    "agentId": "general"
+  }
+]
